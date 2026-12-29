@@ -7,7 +7,7 @@
 
 | ลิงก์ย่อ | ปลายทาง | หมายเหตุ |
 |---|---|---|
-| https://l.kruapitpilai.com/stpr | https://facebook.com/kruapitpilai | ปลายทางชั่วคราวระหว่างเตรียมเว็บสินค้า |
+| https://l.kruapitpilai.com/stpr | https://www.youtube.com/playlist?list=PLUv-zEfb4MHI | รวมวิธีใช้และสูตรจากน้ำปรุงส้มตำปลาร้า 350 มล. (YouTube Playlist) |
 
 ## เพิ่มหรือแก้ไขลิงก์
 
